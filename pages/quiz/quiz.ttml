@@ -1,0 +1,33 @@
+<view class="page">
+  <view class="hero card">
+    <view class="eyebrow">选择题测评</view>
+    <view class="title">完成 3 道题，生成证据清单报告</view>
+    <view class="subtitle">请根据当前情况选择最符合的一项，提交后可查看你的答案和对应证据建议。</view>
+  </view>
+
+  <view class="question-card card" tt:for="{{questions}}" tt:key="id">
+    <view class="question-header">
+      <text class="question-index">题目 {{index + 1}}</text>
+      <text class="question-required">单选</text>
+    </view>
+    <view class="question-title">{{item.title}}</view>
+
+    <radio-group class="option-list" data-question-id="{{item.id}}" bindchange="onChoose">
+      <label
+        class="option {{answers[item.id] === option.value ? 'option-active' : ''}}"
+        tt:for="{{item.options}}"
+        tt:for-item="option"
+        tt:key="value"
+      >
+        <radio value="{{option.value}}" checked="{{answers[item.id] === option.value}}" color="#3478f6" />
+        <view class="option-content">
+          <text class="option-label">{{option.label}}. {{option.text}}</text>
+        </view>
+      </label>
+    </radio-group>
+  </view>
+
+  <view class="footer">
+    <button class="submit-button" type="primary" bindtap="onSubmit">提交答案</button>
+  </view>
+</view>

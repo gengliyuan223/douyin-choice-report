@@ -1,0 +1,133 @@
+page {
+  background: #f5f7fb;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 32rpx 28rpx 160rpx;
+  box-sizing: border-box;
+}
+
+.hero {
+  margin-bottom: 28rpx;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 12rpx;
+  padding: 6rpx 16rpx;
+  color: #2468f2;
+  font-size: 22rpx;
+  font-weight: 700;
+  background: #edf4ff;
+  border-radius: 999rpx;
+}
+
+.title {
+  display: block;
+  color: #17233d;
+  font-size: 44rpx;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.subtitle {
+  display: block;
+  margin-top: 12rpx;
+  color: #6b7588;
+  font-size: 26rpx;
+  line-height: 1.6;
+}
+
+.question-card {
+  margin-bottom: 24rpx;
+  padding: 28rpx;
+}
+
+.question-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16rpx;
+}
+
+.question-index {
+  color: #2468f2;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.question-required {
+  padding: 4rpx 14rpx;
+  color: #7a8499;
+  font-size: 22rpx;
+  background: #f3f6fb;
+  border-radius: 999rpx;
+}
+
+.question-title {
+  color: #17233d;
+  font-size: 30rpx;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.option-list {
+  margin-top: 24rpx;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  margin-top: 18rpx;
+  padding: 22rpx 20rpx;
+  border: 2rpx solid #e6eaf2;
+  border-radius: 18rpx;
+  background: #fbfcff;
+}
+
+.option-active {
+  border-color: #2468f2;
+  background: #edf4ff;
+}
+
+.option-content {
+  display: flex;
+  flex-direction: column;
+  margin-left: 16rpx;
+}
+
+.option-label {
+  color: #26364f;
+  font-size: 28rpx;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.option-text {
+  margin-top: 6rpx;
+  color: #6b7588;
+  font-size: 26rpx;
+  line-height: 1.4;
+}
+
+.footer {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 20rpx 28rpx 34rpx;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 -8rpx 24rpx rgba(31, 45, 61, 0.08);
+}
+
+.submit-button {
+  width: 100%;
+  height: 88rpx;
+  color: #ffffff;
+  font-size: 30rpx;
+  font-weight: 700;
+  line-height: 88rpx;
+  background: #2468f2;
+  border-radius: 44rpx;
+}
