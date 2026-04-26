@@ -1,0 +1,33 @@
+<view class="page">
+  <view class="header">
+    <view class="eyebrow">报告结果页</view>
+    <view class="title">证据清单报告</view>
+    <view class="subtitle">以下内容根据你的选择题答案自动生成。</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">你所选择的答案</view>
+    <block tt:for="{{answers}}" tt:key="id">
+      <view class="answer-item">
+        <view class="question">{{item.index}}. {{item.title}}</view>
+        <view class="answer">{{item.optionLabel}}. {{item.optionText}}</view>
+      </view>
+    </block>
+  </view>
+
+  <view class="card report-card">
+    <view class="card-title">证据清单</view>
+    <view class="paragraph">{{summary}}</view>
+    <view>
+      <block tt:for="{{evidenceList}}" tt:key="*this">
+        <view class="evidence-item">
+          <view class="evidence-desc">{{item}}</view>
+        </view>
+      </block>
+    </view>
+  </view>
+
+  <view class="button-row">
+    <button class="button secondary" bindtap="handleBack">重新答题</button>
+  </view>
+</view>
